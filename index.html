@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090714">
+<title>BUKA BEST CREATIVE WORLD</title>
+<style>
+:root{--bg:#090714;--panel:#151126;--panel2:#1d1734;--gold:#ffd36a;--pink:#ff55c8;--cyan:#61e7ff;--muted:#aaa4bf;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#33205b 0,transparent 35%),radial-gradient(ellipse at 0% 45%,#241044 0,transparent 30%),var(--bg);color:var(--white);font-family:Inter,system-ui,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#090714df;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff18}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{font-weight:1000;letter-spacing:1.5px;font-size:17px}.brand span{color:var(--gold)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#d8d2e9;text-decoration:none;font-size:13px}nav a:hover{color:var(--gold)}
+main{max-width:1180px;margin:auto;padding:0 22px}.hero{padding:72px 0 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:800}.hero h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:16px 0;background:linear-gradient(100deg,#fff 10%,#ffd36a 48%,#ff62d1 85%);background-clip:text;color:transparent;letter-spacing:-3px}
+.hero p{color:#c5bfd7;line-height:1.7;max-width:530px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{border:0;border-radius:13px;padding:13px 18px;font-weight:800;cursor:pointer;background:linear-gradient(100deg,var(--gold),#ff9fcb);color:#171020;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.btn.secondary{background:#ffffff0d;color:white;border:1px solid #ffffff2b}.btn:hover{transform:translateY(-2px)}
+.showcase{min-height:330px;border:1px solid #ffffff26;border-radius:28px;background:linear-gradient(145deg,#21163d,#0c0a19);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 80px #0008}
+.showcase:before,.showcase:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;filter:blur(2px);opacity:.5}.showcase:before{background:#ff4cc9;top:-120px;right:-65px}.showcase:after{background:#4bcfff;bottom:-150px;left:-65px}
+.art{z-index:1;text-align:center;padding:30px}.art .mini{letter-spacing:7px;color:var(--cyan);font-size:11px}.art strong{display:block;font-size:clamp(45px,7vw,76px);line-height:1.05;font-weight:1000;letter-spacing:-3px;text-shadow:0 4px 0 #a95a12,0 9px 0 #713b88,0 16px 30px #000; background:linear-gradient(#fff5c9,#ffce54 45%,#ff7bcb 75%,#a4eaff);background-clip:text;color:transparent}.art small{display:block;color:#e4d9ff;letter-spacing:5px;margin-top:17px}
+.section{padding:38px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}.section h2{font-size:28px;margin:0}.section-head p{color:var(--muted);margin:7px 0 0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile,.studio{background:linear-gradient(145deg,#1b1630,#100d1d);border:1px solid #ffffff18;border-radius:20px;padding:20px}.tile{min-height:145px}.tile .emoji{font-size:27px}.tile h3{margin:12px 0 6px}.tile p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.studio{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}.controls label{display:block;color:#d8d2e9;font-size:13px;margin:14px 0 7px}.controls input,.controls select{width:100%;padding:12px 13px;border-radius:11px;background:#0b0916;border:1px solid #ffffff25;color:white;outline:none}.controls input:focus,.controls select:focus{border-color:var(--cyan)}
+.preview{background:radial-gradient(circle at 50% 30%,#433064,#100c20 70%);border-radius:16px;min-height:300px;display:grid;place-items:center;padding:18px;text-align:center;overflow:hidden}.preview canvas{width:100%;max-width:520px;height:auto;border-radius:10px;box-shadow:0 12px 35px #0008}.preview-note{color:#c7bddb;font-size:12px;margin-top:10px}
+.output{font-size:clamp(25px,5vw,48px);font-weight:1000;overflow-wrap:anywhere;text-shadow:0 4px 18px #ff4cc977}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pill{background:#ffffff0d;border:1px solid #ffffff1e;color:#e7def8;padding:8px 11px;border-radius:99px;font-size:12px;cursor:pointer}
+footer{margin-top:55px;padding:30px 22px;border-top:1px solid #ffffff1a;text-align:center;color:#aaa4bf;font-size:12px}
+.notice{font-size:12px;color:#a9a1bb;margin-top:10px;line-height:1.5}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.grid{grid-template-columns:repeat(2,1fr)}.studio{grid-template-columns:1fr}nav{display:none}}
+@media(max-width:500px){main{padding:0 15px}.grid{grid-template-columns:1fr}.hero h1{letter-spacing:-2px}.showcase{min-height:270px}.section h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">✦ BUKA <span>BEST</span></div><nav><a href="#features">Features</a><a href="#studio">Create</a><a href="#gallery">Gallery</a></nav><a class="btn" href="#studio">Start creating</a></div></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">YOUR IDEAS. YOUR STYLE. YOUR WORLD.</div><h1>WELCOME TO<br>CREATIVE WORLD.</h1><p>A place to create standout nicknames, stylish name art, profile designs and colourful posters. Make something that feels like YOU.</p><div class="actions"><a class="btn" href="#studio">✨ Create something</a><a class="btn secondary" href="#features">Explore features</a></div></div>
+ <div class="showcase"><div class="art"><div class="mini">THE ORIGINAL CREATOR</div><strong>BUKA<br>BEST</strong><small>CREATIVE WORLD</small></div></div>
+</section>
+<section class="section" id="features"><div class="section-head"><div><h2>Explore the creative tools</h2><p>Pick a tool and bring your idea to life.</p></div></div>
+<div class="grid">
+<div class="tile"><div class="emoji">⚡</div><h3>Nickname Creator</h3><p>Find cool, bold and playful nickname ideas.</p></div>
+<div class="tile"><div class="emoji">💎</div><h3>Name Designer</h3><p>Turn names into colourful graphic artwork.</p></div>
+<div class="tile"><div class="emoji">🪩</div><h3>3D Name Art</h3><p>Give your words a bright, dimensional look.</p></div>
+<div class="tile"><div class="emoji">🎨</div><h3>Poster Studio</h3><p>Create a custom poster with your own message.</p></div>
+<div class="tile"><div class="emoji">⚽</div><h3>Football Style</h3><p>Make a sporty design with a team-colour feel.</p></div>
+<div class="tile"><div class="emoji">🎂</div><h3>Birthday Designer</h3><p>Build a celebration graphic for someone special.</p></div>
+</div></section>
+<section class="section" id="studio"><div class="section-head"><div><h2>Creative Studio</h2><p>Type your words, choose a style, then download your design.</p></div></div>
+<div class="studio"><div class="controls">
+<label for="name">Your name or message</label><input id="name" maxlength="28" value="BUKA BEST" placeholder="Type something...">
+<label for="style">Choose your design</label><select id="style"><option value="gold">Luxury Gold</option><option value="neon">Neon Glow</option><option value="rainbow">Rainbow Pop</option><option value="football">Football Energy</option><option value="birthday">Birthday Party</option></select>
+<label for="subtitle">Small tagline (optional)</label><input id="subtitle" maxlength="45" value="CREATIVE WORLD" placeholder="Add a tagline">
+<div class="actions"><button class="btn" id="download">⬇ Download design</button><button class="btn secondary" id="random">Surprise me</button></div>
+<div class="notice">Your design is generated in this browser. No account is needed. This starter version does not yet include AI image generation or online user accounts.</div>
+<div id="nicknames"><label>Nickname ideas</label><div class="pills" id="ideas"></div></div>
+</div>
+<div><div class="preview"><canvas id="canvas" width="1000" height="650"></canvas></div><div class="preview-note">Live preview • Download as a PNG image</div></div>
+</div></section>
+<section class="section" id="gallery"><div class="section-head"><div><h2>Featured inspiration</h2><p>A first look at the Buka Best signature style.</p></div></div>
+<div class="grid">
+<div class="tile"><div class="emoji">👑</div><h3>Royal Creator</h3><p>BUKA BEST — made to stand out.</p></div>
+<div class="tile"><div class="emoji">🌈</div><h3>Colour Explosion</h3><p>Bright colours, big personality.</p></div>
+<div class="tile"><div class="emoji">🚀</div><h3>Next-Level Ideas</h3><p>Your next creation starts here.</p></div>
+</div></section>
+</main>
+<footer>© 2026 BUKA BEST CREATIVE WORLD · Planned launch: 31 DECEMBER 2026<br>Made for imagination, creativity and fun.</footer>
+<script>
+const canvas=document.getElementById('canvas'),ctx=canvas.getContext('2d');
+const nameInput=document.getElementById('name'),styleInput=document.getElementById('style'),subInput=document.getElementById('subtitle');
+const palettes={gold:['#fff2b0','#ffbd36','#f46bce'],neon:['#70fff2','#a65cff','#ff50bd'],rainbow:['#ff647c','#ffc857','#69e8ff'],football:['#e5ff8c','#48d88c','#65b9ff'],birthday:['#ff8bd8','#ffd36a','#9c8cff']};
+function draw(){
+ const name=(nameInput.value.trim()||'YOUR NAME').toUpperCase(),sub=subInput.value.trim().toUpperCase(),colors=palettes[styleInput.value];
+ const g=ctx.createLinearGradient(0,0,1000,650);g.addColorStop(0,'#21143d');g.addColorStop(.55,'#100c20');g.addColorStop(1,'#351b4a');ctx.fillStyle=g;ctx.fillRect(0,0,1000,650);
+ for(let i=0;i<75;i++){let x=(i*137)%1000,y=(i*83)%650;ctx.fillStyle=i%3===0?'#ffffff55':'#d6a9ff33';ctx.beginPath();ctx.arc(x,y,(i%3)+1,0,Math.PI*2);ctx.fill()}
+ ctx.textAlign='center';ctx.shadowColor=colors[1];ctx.shadowBlur=28;ctx.font='900 105px Arial';let grad=ctx.createLinearGradient(200,180,800,480);grad.addColorStop(0,colors[0]);grad.addColorStop(.52,colors[1]);grad.addColorStop(1,colors[2]);ctx.fillStyle=grad;
+ let size=105;ctx.font=`900 ${size}px Arial`;while(ctx.measureText(name).width>850&&size>36){size-=4;ctx.font=`900 ${size}px Arial`}
+ ctx.fillText(name,500,330);ctx.shadowBlur=0;ctx.fillStyle='#ffffff';ctx.font='bold 24px Arial';ctx.letterSpacing='8px';ctx.fillText(sub,500,395);
+ ctx.fillStyle='#ffffff99';ctx.font='16px Arial';ctx.fillText('BUKA BEST CREATIVE WORLD',500,570);
+ ctx.strokeStyle=colors[0];ctx.lineWidth=3;ctx.strokeRect(28,28,944,594);
+}
+[nameInput,styleInput,subInput].forEach(el=>el.addEventListener('input',draw));
+document.getElementById('download').addEventListener('click',()=>{const a=document.createElement('a');a.download='buka-best-creative-design.png';a.href=canvas.toDataURL('image/png');a.click()});
+document.getElementById('random').addEventListener('click',()=>{const names=['BOSS BUKA','B-STAR','BUKA LEGEND','BEST MODE','SUPER B'];nameInput.value=names[Math.floor(Math.random()*names.length)];styleInput.selectedIndex=Math.floor(Math.random()*styleInput.options.length);draw()});
+const ideas=['BukaBoss','B-Star','BukaLegend','BestVibes','BukaGlow','BukaX'];
+const holder=document.getElementById('ideas');ideas.forEach(v=>{const b=document.createElement('button');b.className='pill';b.textContent=v;b.onclick=()=>{nameInput.value=v;draw()};holder.appendChild(b)});
+draw();
+</script>
+</body></html>
